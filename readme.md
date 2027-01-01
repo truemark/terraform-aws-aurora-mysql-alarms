@@ -1,4 +1,18 @@
 # Aurora MySQL Alarms
+
+> [!WARNING]
+> **Deprecated.** This module no longer receives updates. Published versions stay
+> available, but new work should use
+> [rds-aurora-alarms](https://github.com/truemark/terraform-aws-modules/tree/main/modules/rds-aurora-alarms):
+>
+> ```hcl
+> source  = "truemark/modules/aws//modules/rds-aurora-alarms"
+> version = "~> 0.4"
+> ```
+>
+> It is not a drop-in replacement. It has different inputs and does not include
+> every Aurora MySQL alarm defined here.
+
 This module defines several alarms specific to Aurora MySQL. The intent is for this module to be included in database modules and stacks, abstracting away everything except the required parameters listed in the table below. Read [here](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Aurora.AuroraMonitoring.Metrics.html) for a thorough description of all Aurora metrics. 
 
 Parameter name | Required? | Description
